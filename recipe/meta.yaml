@@ -3,7 +3,7 @@
 
 package:
   name: r-geoarrow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9dbc0ff88d429b9b2150c78e45328ee7c1b8e19ea5972b646cbad76ea0d23e2d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
